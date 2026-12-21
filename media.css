@@ -1,0 +1,306 @@
+/* Extra large devices (large desktops, 1200px and up) XL */
+@media (min-width: 1200px) {
+
+    .body #skill-section .right-content .skill-progress-track {
+        height: 10px;
+    }
+}
+
+/* Large devices (desktops, 992px and up) LG*/
+@media (min-width: 992px) and (max-width: 1199.98px) {
+
+    .body #skill-section .right-content .skill-progress-header h3 {
+        font-size: 22px;
+    }
+    .body #skill-section .right-content .skill-progress-header span {
+        font-size: 22px;
+    }
+    .body #skill-section .right-content .skill-progress-card p {
+        font-size: 18px;
+    }
+    .body #skill-section .right-content .skill-progress-track {
+        height: 9px;
+    }
+}
+
+/* Medium devices (tablets, 768px and up) SM*/
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .nav-bar .right {
+        display: none;
+    }
+
+    .body .home-section .right-content .json-card {
+        display: none;
+    }
+
+    .body .home-section .right-content .macbook-bg {
+        width: 700px;
+    }
+
+    .body .home-section .right-content .current-company {
+        display: none;
+    }
+
+    .body .home-section .left-content .json-card {
+        display: block;
+    }
+
+    .experience-section .json-card {
+        display: none;
+    }
+
+    .skill-item {
+
+        border: none;
+        border-radius: 10px;
+        background-color: transparent;
+
+    }
+
+    .skill-section .right-content {
+        display: none;
+    }
+
+    .body #skill-section .right-content .skill-progress-header h3 {
+        font-size: 18px;
+    }
+    .body #skill-section .right-content .skill-progress-header span {
+        font-size: 18px;
+    }
+    .body #skill-section .right-content .skill-progress-card p {
+        font-size: 14px;
+    }
+    .body #skill-section .right-content .skill-progress-track {
+        height: 7px;
+    }
+
+    /* skill-progress-track */
+    /* skill-progress-header */
+
+
+
+}
+
+/* Small devices (landscape phones, 576px and up) MD*/
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .nav-bar .menu {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .body .home-section .right-content .json-card {
+        display: none;
+
+    }
+
+    .body .home-section .right-content .macbook-bg {
+        display: none;
+    }
+
+    .body .home-section .right-content .current-company {
+        display: none;
+    }
+
+    .experience-section .json-card {
+        display: none;
+    }
+
+}
+
+/* Extra small devices (portrait phones, less than 576px) COL*/
+@media (max-width: 575.98px) {
+    .body {
+        padding-top: 40px;
+    }
+
+    .nav-bar .menu {
+        display: none;
+    }
+
+    .body .home-section .left-content h2 {
+        font-size: 55px;
+    }
+
+    .body .home-section .left-content .h3-title {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+
+    .body .home-section .right-content .json-card {
+        display: none;
+    }
+
+    .body .home-section .right-content .current-company {
+        display: none;
+    }
+
+    .bg-container .nav-bar .username {
+        display: none;
+
+    }
+
+    .nav-bar .drawer-btn {
+        display: block;
+    }
+
+    .nav-bar .right .telegram-icon {
+        display: block;
+    }
+
+    .nav-bar .right .talk-button {
+        display: none;
+    }
+
+    .experience-section .json-card {
+        display: none;
+    }
+
+
+}
+
+
+
+
+
+
+/* Out custom */
+@media (max-width: 576px) {
+    .home-section .skills-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .section-divider {
+        gap: 12px;
+    }
+
+    .section-divider span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+}
+
+@media (max-width: 767px) {
+    .home-section .right-content {
+        min-height: 350px;
+    }
+
+    .home-section .macbook-bg {
+        width: 100%;
+        right: 0;
+        bottom: 0;
+        opacity: 0.65;
+    }
+}
+
+/* Keep the spacious XL layout, but scale section rhythm down as columns narrow. */
+@media (min-width: 768px) and (max-width: 1199.98px) {
+    .home-section .right-content {
+        min-height: 460px;
+    }
+
+    .section-divider {
+        gap: 20px;
+        margin: 44px 0;
+    }
+
+    .body .about-me .right-content {
+        margin-top: 44px;
+    }
+
+    .experience-section {
+        padding: 56px 0;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .nav-bar .menu ul a {
+        font-size: 12px;
+        padding: 0 4px;
+        white-space: nowrap;
+    }
+
+    .home-section .right-content {
+        min-height: 360px;
+    }
+
+    .body .home-section .left-content h2 {
+        font-size: clamp(48px, 7vw, 56px);
+        line-height: 1;
+    }
+
+    .body .home-section .left-content .card-block > div {
+        flex: 1 1 0;
+        max-width: 33.3333%;
+    }
+
+    .body .about-me > .left-content,
+    .body .about-me > .right-content {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .body .home-section .right-content .macbook-bg {
+        width: min(540px, 135%);
+        right: 0;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .home-section .right-content {
+        display: none;
+    }
+
+    .section-divider {
+        gap: 16px;
+        margin: 34px 0;
+    }
+
+    .body .about-me .right-content {
+        margin-top: 24px;
+    }
+
+    .experience-section {
+        padding: 40px 0;
+    }
+
+    .skill-progress-card {
+        padding: 24px;
+    }
+
+    .project-card {
+        margin-top: 16px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .section-divider {
+        gap: 12px;
+        margin: 28px 0;
+    }
+
+    .section-divider span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .experience-section {
+        padding: 28px 0;
+    }
+
+    .experience-timeline {
+        margin-top: 24px;
+    }
+
+    .experience-card {
+        margin-bottom: 18px;
+    }
+
+    .skill-progress-card {
+        padding: 20px;
+    }
+}
